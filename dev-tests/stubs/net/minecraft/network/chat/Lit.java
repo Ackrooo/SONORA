@@ -1,0 +1,1 @@
+package net.minecraft.network.chat; import net.minecraft.ChatFormatting; public class Lit implements MutableComponent { final String s; public Lit(String s){this.s=s;} public String getString(){return s;} public MutableComponent withStyle(ChatFormatting f){return this;} public MutableComponent withStyle(ChatFormatting... f){return this;} }

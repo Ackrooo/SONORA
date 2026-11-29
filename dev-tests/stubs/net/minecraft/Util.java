@@ -1,0 +1,1 @@
+package net.minecraft; public class Util { public interface OS { void openUri(String s); void openPath(java.nio.file.Path p);} public static OS getPlatform(){ return new OS(){ public void openUri(String s){} public void openPath(java.nio.file.Path p){} }; } }

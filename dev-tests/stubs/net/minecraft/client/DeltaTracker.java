@@ -1,0 +1,1 @@
+package net.minecraft.client; public interface DeltaTracker { float getGameTimeDeltaPartialTick(boolean b); }

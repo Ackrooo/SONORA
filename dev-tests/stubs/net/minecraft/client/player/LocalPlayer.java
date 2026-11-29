@@ -1,0 +1,1 @@
+package net.minecraft.client.player; public class LocalPlayer { public float getViewYRot(float f){return 0;} public float getViewXRot(float f){return 0;} }

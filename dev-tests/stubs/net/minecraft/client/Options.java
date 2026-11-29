@@ -1,0 +1,2 @@
+package net.minecraft.client;
+public class Options { public boolean hideGui; public OptionInstance<Integer> fov(){ OptionInstance<Integer> o = new OptionInstance<>(); o.v = 70; return o;} public CameraType getCameraType(){return CameraType.FIRST_PERSON;} public void save(){} }

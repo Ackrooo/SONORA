@@ -1,0 +1,1 @@
+package net.minecraft.core.registries; import net.minecraft.core.Registry; import net.minecraft.sounds.SoundEvent; public class BuiltInRegistries { public static Registry<SoundEvent> SOUND_EVENT; }

@@ -1,0 +1,1 @@
+package net.minecraft.client.renderer.texture; import com.mojang.blaze3d.platform.NativeImage; public class DynamicTexture extends AbstractTexture { public DynamicTexture(java.util.function.Supplier<String> s, NativeImage i){} }

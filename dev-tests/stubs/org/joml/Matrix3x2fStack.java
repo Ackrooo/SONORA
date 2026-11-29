@@ -1,0 +1,3 @@
+package org.joml; public class Matrix3x2fStack { int depth; public Matrix3x2fStack pushMatrix(){depth++;return this;} public Matrix3x2fStack popMatrix(){ if(--depth<0) throw new IllegalStateException("pop without push"); return this;}
+ public Matrix3x2fStack translate(float x,float y){ if (Float.isNaN(x)||Float.isNaN(y)||Float.isInfinite(x)||Float.isInfinite(y)) throw new IllegalStateException("NaN translate"); return this;}
+ public Matrix3x2fStack scale(float x,float y){ if (Float.isNaN(x)||x<=0) throw new IllegalStateException("bad scale "+x); return this;} }

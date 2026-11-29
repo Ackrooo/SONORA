@@ -1,0 +1,1 @@
+package net.fabricmc.fabric.api.client.event.lifecycle.v1; import net.fabricmc.fabric.api.event.Event; public class ClientLifecycleEvents { public interface ClientStopping { void onClientStopping(net.minecraft.client.Minecraft m); } public static final Event<ClientStopping> CLIENT_STOPPING = new Event<>(); }

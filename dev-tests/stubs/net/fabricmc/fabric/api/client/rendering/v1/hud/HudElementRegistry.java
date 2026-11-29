@@ -1,0 +1,1 @@
+package net.fabricmc.fabric.api.client.rendering.v1.hud; public class HudElementRegistry { public static void addLast(net.minecraft.resources.Identifier i, HudElement e){} }

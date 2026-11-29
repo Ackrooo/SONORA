@@ -1,0 +1,1 @@
+package net.minecraft.core; import net.minecraft.resources.Identifier; public interface Registry<T> { static <V,T extends V> T register(Registry<V> r, Identifier id, T t){return t;} }

@@ -1,0 +1,1 @@
+package net.minecraft.network.chat; import net.minecraft.ChatFormatting; public interface MutableComponent extends Component { MutableComponent withStyle(ChatFormatting f); MutableComponent withStyle(ChatFormatting... f); }

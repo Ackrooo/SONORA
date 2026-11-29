@@ -1,0 +1,1 @@
+package net.minecraft.client.gui; import net.minecraft.network.chat.Component; public class Font { public int lineHeight=9; public int width(Component c){return c.getString().length()*6;} public int width(String s){return s.length()*6;} }

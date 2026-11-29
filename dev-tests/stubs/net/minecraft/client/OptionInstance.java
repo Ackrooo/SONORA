@@ -1,0 +1,1 @@
+package net.minecraft.client; public class OptionInstance<T> { public T v; public T get(){return v;} }
